@@ -1,0 +1,15 @@
+C:\Users\Ghulam Qadir\source\repos\InventoryManangementSystem\InventoryManangementSystem\bin\Debug\InventoryManangementSystem.exe
+C:\Users\Ghulam Qadir\source\repos\InventoryManangementSystem\InventoryManangementSystem\bin\Debug\InventoryManangementSystem.exe.config
+C:\Users\Ghulam Qadir\source\repos\InventoryManangementSystem\InventoryManangementSystem\obj\Debug\InventoryManangementSystem.csproj.AssemblyReference.cache
+C:\Users\Ghulam Qadir\source\repos\InventoryManangementSystem\InventoryManangementSystem\obj\Debug\InventoryManangementSystem.LoginForm.resources
+C:\Users\Ghulam Qadir\source\repos\InventoryManangementSystem\InventoryManangementSystem\obj\Debug\InventoryManangementSystem.Form2.resources
+C:\Users\Ghulam Qadir\source\repos\InventoryManangementSystem\InventoryManangementSystem\obj\Debug\InventoryManangementSystem.Form3.resources
+C:\Users\Ghulam Qadir\source\repos\InventoryManangementSystem\InventoryManangementSystem\obj\Debug\InventoryManangementSystem.Form4.resources
+C:\Users\Ghulam Qadir\source\repos\InventoryManangementSystem\InventoryManangementSystem\obj\Debug\InventoryManangementSystem.Form5.resources
+C:\Users\Ghulam Qadir\source\repos\InventoryManangementSystem\InventoryManangementSystem\obj\Debug\InventoryManangementSystem.Form6.resources
+C:\Users\Ghulam Qadir\source\repos\InventoryManangementSystem\InventoryManangementSystem\obj\Debug\InventoryManangementSystem.Properties.Resources.resources
+C:\Users\Ghulam Qadir\source\repos\InventoryManangementSystem\InventoryManangementSystem\obj\Debug\InventoryManangementSystem.csproj.GenerateResource.cache
+C:\Users\Ghulam Qadir\source\repos\InventoryManangementSystem\InventoryManangementSystem\obj\Debug\InventoryManangementSystem.csproj.CoreCompileInputs.cache
+C:\Users\Ghulam Qadir\source\repos\InventoryManangementSystem\InventoryManangementSystem\obj\Debug\InventoryManangementSystem.exe
+C:\Users\Ghulam Qadir\source\repos\InventoryManangementSystem\InventoryManangementSystem\obj\Debug\InventoryManangementSystem.pdb
+C:\Users\Ghulam Qadir\source\repos\InventoryManangementSystem\InventoryManangementSystem\bin\Debug\InventoryManangementSystem.pdb
